@@ -1,4 +1,8 @@
-You can improve the [[OpenDomo]] experience by installing new plugins with additional features.
+You can improve the [[OpenDomo]] experience by installing new plugins with additional features, for instance the following:
+
+ - Voice recognition plugin for OpenDomo:  https://github.com/loureiromahia/OpenDomo_VR
+ - Android application for OpenDomo: https://github.com/gt20cat/RemoteDomo 
+ - Web interface for OpenDomo: https://github.com/opalenzuela/opendomo-cgi
 
 ## Creating new plugins
 ### Pre-requirements
