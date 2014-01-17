@@ -1,8 +1,4 @@
-The filesystem is based in a standard Debian distribution, but with several modifications. First of all, instead of one disk partition, we have many:
-* ramdrive
-* squashFS
-
-Also, there are some directories with very specific functions:
+The filesystem is based in a standard Debian distribution, but with several modifications, like some directories with very specific functions:
 * **/usr/local/opendomo/** will contain all the files for [[OpenDomo]]'s applications
 * **/usr/local/opendomo/bin/** to store tools, such as scripts that don't follow the service syntax
 * **/usr/local/opendomo/daemons/** contains the [[Daemon]] scripts
