@@ -6,6 +6,8 @@ Also, there are some directories with very specific functions:
 * **/usr/local/opendomo/** will contain all the files for OpenDomo's applications
 * **/usr/local/opendomo/bin/** to store tools, such as scripts that don't follow the service syntax
 * **/usr/local/opendomo/daemons/** contains the [[Daemon]] scripts
+* **/usr/local/opendomo/events/** contains the event descriptions
+* **/usr/local/opendomo/eventhandlers/** contains the eventhandler scripts
 * **/usr/local/opendomo/services/** contains scripts classified by interface location, like the following:
 * **/usr/local/opendomo/services/config/** all scripts shown in "Configuration" tab
 * **/usr/local/opendomo/services/control/** all scripts shown in "Control" tab
