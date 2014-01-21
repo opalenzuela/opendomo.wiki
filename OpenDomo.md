@@ -1,4 +1,4 @@
-This is the new planning website of [The OpenDomo Project](http://es.opendomo.org/node) and future code repository. 
+This is the new website of [The OpenDomo Project](http://es.opendomo.org/) and future code repository, and can be [downloaded here](http://es.opendomo.org/downloads).
 
 Information about the [[Filesystem]], [[Daemon]] and [[Plugins]] is available in this website. 
 
