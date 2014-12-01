@@ -1,0 +1,1 @@
+[Community page (ES)](http://es.opendomo.org) [(EN)](http://en.opendomo.org) - [Downloads](http://es.opendomo.org/downloads) - [OpenDomo Services S.L.](http://www.opendomo.com) &copy;
