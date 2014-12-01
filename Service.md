@@ -21,6 +21,8 @@ For the sake of maintainability, it's recommended to follow some best practices 
 1. Use comments wisely: 
 
 >     # Use this format to comment the purpose of the following line
->     ## This format is understood as a part of the explanation of the script's objectives
+>     ## This format is understood as a part of the explanation of the script's 
+>     ## objectives, so you can use multiple lines, since they will be extracted
+>     ## automatically when generating doc pages.
 
 2. If you are expecting to have some special type of interaction (drag&drop, long press, etc) use TIP blocks to inform the user about it.
