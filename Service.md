@@ -1,3 +1,9 @@
+Services are simple programs that perform concrete operations on the [[OpenDomo]] system. They are very important because they become the main entry point for human interaction in a different levels.
+
+## Interface
+One of the most important features of the **services** is the construction of the [[interface]]. Using a very simple syntax, based on keywords and tabulations, the CGI is able to process it and generate a complex HTML5 interface with a rich user experience. In the [[interface]] page all these possibilities are explained with full detail.
+
+## Requirements
 In order to interact with the user, certain scripts (that we call Services) need to follow a certain characteristics and requirements:
 
 1. The output format is essential, since it has to be processed by our web interface. 
