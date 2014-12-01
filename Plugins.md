@@ -17,7 +17,7 @@ In order to improve the development speed, we recommend to open a new repository
 
 1. Create an empty repository, with a descriptive name (it's useful to add "opendomo-" as a prefix; it will help us to track them!). The first file to commit should be a README file, explaining the objectives of the plugin. After this, you can already notify us about your idea!
 2. Prepare the [[Filesystem]] structure: you will need, the usr/local/opendomo and var/opendomo directories. If you have some files that needs to be processed before packaging, use a src/ directory for that. This one shouldn't be included in the plugin package.
-3. Create the packaging script, with the following name: mkpkg.sh The contents of this script, as you can see in the existent plugin pages, it's essentially a call to the "tar" command.
+3. Create the packaging scripts, with the names: mkpkg.sh and build.bat. The contents of this script, as you can see in the existent plugin pages, it's essentially a call to the "tar" command in Linux systems or 7z.exe in Windows.
 4. At this point, you can start creating any [[Service]] or [[Daemon]] required for your plugin.
 5. Finally, invoke the **mkpkg.sh** script to pack the file, and publish it in the releases section of your project repository.
 
