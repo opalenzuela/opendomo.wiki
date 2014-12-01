@@ -6,10 +6,10 @@ In order to interact with the user, certain scripts (that we call Services) need
 4. The scripts must be located in one of the subdirectories in /usr/local/opendomo/services, so it will appear in the proper interface section. Tip: if stored in "syscripts", it will be accessible, but excluded from the interface listing.
 5. The header of the script must include the following format:
 
-       #!/bin/sh
-       #desc:[Name of the script]
-       #package:[package code]
-       #type:[local|redundant|multiple]
+>        #!/bin/sh
+>        #desc:[Name of the script]
+>        #package:[package code]
+>        #type:[local|redundant|multiple]
 
 6. If the script can be executed by user profiles, it will need to have a "group" header with "users" value.
 7. Output text shall be in English. 
