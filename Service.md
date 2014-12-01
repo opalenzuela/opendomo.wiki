@@ -17,9 +17,10 @@ In order to interact with the user, certain scripts (that we call Services) need
 
 ## Guidelines
 For the sake of maintainability, it's recommended to follow some best practices that will make the code of all different projects more uniform. 
+
 1. Use comments wisely: 
 
-     # Use this format to comment the purpose of the following line
-     ## This format is understood as a part of the explanation of the script's objectives
+>     # Use this format to comment the purpose of the following line
+>     ## This format is understood as a part of the explanation of the script's objectives
 
 2. If you are expecting to have some special type of interaction (drag&drop, long press, etc) use TIP blocks to inform the user about it.
