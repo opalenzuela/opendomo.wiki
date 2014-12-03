@@ -16,6 +16,11 @@ Or we can see the state of it by:
 
     {scriptname} status
 
+## Requirements
+
+1. If we execute {scriptname} start and the daemon is already started, it should exit with a controlled return value instead of starting another instance of the daemon
+2. Daemon's output should be limited to the LSB standard (see examples)
+
 ## Return values 
 Apart from the standard output, return values are very important to provide information about the daemon status. For instance, exiting with code zero to start, stop or restart commands will indicate that operation was successful. Executing a stop command on an already stopped daemon will return an error code different than zero (2 is recommended). 
 
